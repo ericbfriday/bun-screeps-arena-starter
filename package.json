@@ -1,0 +1,27 @@
+{
+  "name": "screeps-arena-typescript-bun-starter",
+  "module": "main.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bun build --external game --external arena --outdir ./dist --root ./src --entry-naming '[dir]/[name]/main.mjs' src/{ctf,sns,cnc}/{basic,advanced}/*-main.ts",
+    "build:watch": "bun build --external game --external arena --outdir ./dist --root ./src --entry-naming '[dir]/[name]/main.mjs' --watch src/{ctf,sns,cnc}/basic/advanced/*-main.ts",
+    "lint": "bun biome lint src/",
+    "fmt": "bun biome format src/",
+    "check": "bun biome check src/"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/bun": "latest",
+    "@types/lodash": "^4.17.13",
+    "@types/screeps-arena": "screepers/typed-screeps-arena#season-beta"
+  },
+  "peerDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "ansi-styles": "^6.2.1",
+    "lodash": "^4.17.21",
+    "loglevel": "^1.9.2",
+    "loglevel-plugin-prefix": "^0.8.4"
+  }
+}
